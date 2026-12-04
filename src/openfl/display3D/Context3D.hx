@@ -404,7 +404,7 @@ import lime.math.Vector2;
 			TextureBase.__supportsBGRA = true;
 			TextureBase.__textureFormat = 0x80E1/*BGRA*/;
 			#elseif mobile
-			var bgraExtension:Dynamic = bgraExtension = gl.getExtension("EXT_bgra");
+			var bgraExtension:Dynamic = gl.getExtension("EXT_bgra");
 			if (bgraExtension == null) bgraExtension = gl.getExtension("EXT_texture_format_BGRA8888");
 			if (bgraExtension == null) bgraExtension = gl.getExtension("APPLE_texture_format_BGRA8888");
 
